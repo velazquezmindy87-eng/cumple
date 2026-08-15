@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feliz cumpleaños 💙</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ============================= -->
+    <!-- PANTALLA DE INICIO -->
+    <!-- ============================= -->
+
+    <section id="inicio" class="pantalla-inicio">
+
+        <div class="estrellas"></div>
+
+        <div class="contenido-inicio">
+
+            <p class="pequeno">PARA UNA PERSONA MUY ESPECIAL</p>
+
+            <h1>Feliz cumpleaños Morr</h1>
+
+            <div class="corazon">♡</div>
+
+            <p class="subtitulo">
+                Tengo una pequeña sorpresa para ti...
+            </p>
+
+            <button class="boton-descubrir" onclick="mostrarSorpresa()">
+                ✨ Toca para descubrirla ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- MENU DE LAS 4 SORPRESAS -->
+    <!-- ============================= -->
+
+    <main id="sorpresa" class="sorpresa oculto">
+
+        <div class="encabezado">
+
+            <p>UNA PEQUEÑA SORPRESA PARA TI</p>
+
+            <h2>Elige una sorpresa 💙</h2>
+
+            <span>
+                Puedes abrirlas en el orden que quieras...
+            </span>
+
+        </div>
+
+
+        <div class="tarjetas">
+
+
+            <!-- CANCIÓN -->
+
+            <div class="tarjeta" onclick="abrirSeccion('musica')">
+
+                <div class="icono">🎵</div>
+
+                <h3>Nuestra canción</h3>
+
+                <p>
+                    Una canción que me hace pensar en ti.
+                </p>
+
+                <span class="ver">Abrir →</span>
+
+            </div>
+
+
+            <!-- FOTOS -->
+
+            <div class="tarjeta" onclick="abrirSeccion('fotos')">
+
+                <div class="icono">📸</div>
+
+                <h3>Nuestras fotitos</h3>
+
+                <p>
+                    Algunos recuerdos que guardo con mucho cariño.
+                </p>
+
+                <span class="ver">Abrir →</span>
+
+            </div>
+
+
+            <!-- RECUERDOS -->
+
+            <div class="tarjeta" onclick="abrirSeccion('recuerdos')">
+
+                <div class="icono">💙</div>
+
+                <h3>Siempre en mi corazón</h3>
+
+                <p>
+                    Algunas razones por las que eres tan especial.
+                </p>
+
+                <span class="ver">Abrir →</span>
+
+            </div>
+
+
+            <!-- CARTA -->
+
+            <div class="tarjeta" onclick="abrirSeccion('carta')">
+
+                <div class="icono">✉️</div>
+
+                <h3>Una carta para ti</h3>
+
+                <p>
+                    Hay algo que quiero decirte...
+                </p>
+
+                <span class="ver">Abrir →</span>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ============================= -->
+    <!-- SECCIÓN CANCIÓN -->
+    <!-- ============================= -->
+
+    <section id="musica" class="seccion oculto">
+
+        <button class="volver" onclick="volverMenu()">
+            ← Volver
+        </button>
+
+        <div class="contenido-seccion">
+
+            <span class="numero">01</span>
+
+            <h2>Nuestra canción 🎵</h2>
+
+            <p>
+                Hay canciones que simplemente suenan diferente
+                cuando las relacionamos con alguien especial.
+            </p>
+
+            <div class="disco">
+                ♪
+            </div>
+
+            <!-- CAMBIA ESTE LINK POR LA CANCIÓN QUE QUIERAS -->
+
+            <a
+                href="https://youtu.be/E0UN-pVTLf4?si=whvzZXPSEyahzc87"
+                target="_blank"
+                class="boton-musica"
+            >
+                ▶ Escuchar nuestra canción
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECCIÓN FOTOS -->
+    <!-- ============================= -->
+
+    <section id="fotos" class="seccion oculto">
+
+        <button class="volver" onclick="volverMenu()">
+            ← Volver
+        </button>
+
+        <div class="contenido-seccion">
+
+            <span class="numero">02</span>
+
+            <h2>Nuestras fotitos 📸</h2>
+
+            <p>
+                las fotos que mas amo estando contigo.
+            </p>
+
+
+            <div class="galeria">
+
+                <div class="foto">
+                    <img src="img1.jpeg" alt="Nuestro recuerdo">
+                </div>
+
+                <div class="foto">
+                    <img src="img2.jpeg" alt="Nuestro recuerdo">
+                </div>
+
+                <div class="foto">
+                    <img src="img3.jpeg" alt="Nuestro recuerdo">
+                </div>
+
+                <div class="foto">
+                    <img src="img4.jpeg" alt="Nuestro recuerdo">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECCIÓN RECUERDOS -->
+    <!-- ============================= -->
+
+    <section id="recuerdos" class="seccion oculto">
+
+        <button class="volver" onclick="volverMenu()">
+            ← Volver
+        </button>
+
+        <div class="contenido-seccion">
+
+            <span class="numero">03</span>
+
+            <h2>Siempre en mi corazón 💙</h2>
+
+            <p>
+                Algunas pequeñas cosas que quiero recordarte.
+            </p>
+
+
+            <div class="recuerdos-container">
+
+
+                <div class="recuerdo">
+                    <span>01</span>
+
+                    <h3>Por tus sonrisas</h3>
+
+                    <p>
+                        Porque una de las cosas que más me gusta
+                        es verte feliz y saber que puedo compartir
+                        momentos contigo.
+                    </p>
+                </div>
+
+
+                <div class="recuerdo">
+                    <span>02</span>
+
+                    <h3>Por nuestros recuerdos</h3>
+
+                    <p>
+                        Cada momento que hemos compartido se ha
+                        convertido en una pequeña historia que
+                        guardo con mucho cariño.
+                    </p>
+                </div>
+
+
+                <div class="recuerdo">
+                    <span>03</span>
+
+                    <h3>Por ser tú</h3>
+
+                    <p>
+                        No necesito una razón complicada.
+                        Me gusta la persona que eres y todo lo
+                        que te hace ser especial.
+                    </p>
+                </div>
+
+
+                <div class="recuerdo">
+                    <span>04</span>
+
+                    <h3>Por lo que todavía falta</h3>
+
+                    <p>
+                        Porque todavía quedan muchos momentos,
+                        risas, fotografías y recuerdos por crear.
+                    </p>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- SECCIÓN CARTA -->
+    <!-- ============================= -->
+
+    <section id="carta" class="seccion carta-seccion oculto">
+
+        <button class="volver" onclick="volverMenu()">
+            ← Volver
+        </button>
+
+
+        <div class="contenido-seccion">
+
+            <span class="numero">04</span>
+
+            <h2>Una carta para ti ✉️</h2>
+
+            <p>
+                Esta parte es solamente para ti.
+            </p>
+
+
+            <div class="sobre-container">
+
+                <div class="sobre" onclick="abrirCarta()">
+
+                    <div class="triangulo"></div>
+
+                    <div class="sello">
+                        💙
+                    </div>
+
+                    <p>Toca el sobre</p>
+
+                </div>
+
+            </div>
+
+
+            <div id="textoCarta" class="texto-carta">
+
+                <h3>Para mi esposito 💙</h3>
+
+                <p>
+                    Feliz cumpleaños esposito mio.
+                </p>
+
+                <p>
+                    Hoy quiero aprovechar este día para recordarte
+                    lo importante y especial que eres para mí.
+                </p>
+
+                <p>
+                    Gracias por cada momento, por cada sonrisa,
+                    por las conversaciones, por los recuerdos
+                    y por todas esas pequeñas cosas que hacen
+                    que estar contigo sea especial.
+                </p>
+
+                <p>
+                    Deseo que este nuevo año de tu vida esté lleno
+                    de cosas bonitas, sueños cumplidos y muchos
+                    momentos que podamos recordar juntos.
+                </p>
+
+                <p>
+                    Espero poder seguir formando parte de muchas
+                    de esas historias y poderte apoyar en muchas cosas.
+                </p>
+
+                <p class="firma">
+                    Con mucho cariño, <br>
+                    alguien que te quiere y te ama muchísimo. 💙
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- FINAL -->
+    <!-- ============================= -->
+
+    <section id="final" class="final oculto">
+
+        <div class="final-contenido">
+
+            <div class="corazones">
+                💙 ✨ 💙
+            </div>
+
+            <h2>Gracias por todo</h2>
+
+            <p>
+                Gracias por formar parte de mi vida.
+            </p>
+
+            <h1>
+                Feliz cumpleaños 💙
+            </h1>
+
+            <p class="final-pequeno">
+                Que este sea solamente el comienzo
+                de un año lleno de cosas bonitas.
+            </p>
+
+            <div class="estrellas-final">
+                ✦　✧　✦　✧　✦
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
